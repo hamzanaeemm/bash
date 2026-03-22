@@ -8,7 +8,7 @@ const grid = document.getElementById("optionsGrid");
     const overlayContext = document.getElementById("overlayContext");
     const overlayDemo = document.getElementById("overlayDemo");
     const copyToast = document.getElementById("copyToast");
-    //vercel
+
     let copyToastTimer = null;
     let demoRunId = 0;
     let overlayHideTimer = null;
